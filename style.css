@@ -1,0 +1,100 @@
+:root {
+    --primary-color: #e50914;
+    --secondary-color: #221f1f;
+    --text-light: #f5f5f1;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background: linear-gradient(135deg, #1e1e1e 0%, #2d2d2d 100%);
+    color: var(--text-light);
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+}
+
+main {
+    flex: 1;
+}
+
+.navbar {
+    background: linear-gradient(90deg, var(--secondary-color) 0%, #1a1a1a 100%) !important;
+    box-shadow: 0 2px 10px rgba(0, 0, 0, 0.3);
+}
+
+.navbar-brand {
+    font-size: 1.5rem;
+    font-weight: bold;
+    color: var(--primary-color) !important;
+    letter-spacing: 1px;
+}
+
+.card {
+    background: rgba(255, 255, 255, 0.05);
+    border: 1px solid rgba(255, 255, 255, 0.1);
+    backdrop-filter: blur(10px);
+    transition: all 0.3s ease;
+    color: var(--text-light);
+}
+
+.card:hover {
+    transform: translateY(-5px);
+    background: rgba(255, 255, 255, 0.08);
+    box-shadow: 0 10px 30px rgba(229, 9, 20, 0.2) !important;
+}
+
+.recommendation-card {
+    cursor: pointer;
+    border-left: 4px solid var(--primary-color);
+}
+
+.recommendation-card:hover {
+    box-shadow: 0 10px 30px rgba(229, 9, 20, 0.3) !important;
+}
+
+.form-control,
+.form-select {
+    background: rgba(255, 255, 255, 0.05);
+    border: 1px solid rgba(255, 255, 255, 0.2);
+    color: var(--text-light);
+}
+
+.form-control:focus,
+.form-select:focus {
+    background: rgba(255, 255, 255, 0.08);
+    border-color: var(--primary-color);
+    color: var(--text-light);
+    box-shadow: 0 0 0 0.2rem rgba(229, 9, 20, 0.25);
+}
+
+.form-control::placeholder {
+    color: rgba(255, 255, 255, 0.5);
+}
+
+.btn-primary {
+    background: var(--primary-color);
+    border-color: var(--primary-color);
+    font-weight: 600;
+    transition: all 0.3s ease;
+}
+
+.btn-primary:hover {
+    background: #cc0812;
+    border-color: #cc0812;
+}
+
+.display-4 {
+    color: var(--primary-color);
+    font-weight: 700;
+}
+
+footer {
+    margin-top: auto;
+    background: var(--secondary-color) !important;
+}
